@@ -1,5 +1,7 @@
-# raspberry-pi5-repair
-Documentation/Resources for Repairing Raspberry PI 5
+# pi5-repair
+Unofficial notes on repairing a Raspberry Pi 5.
+
+Not affiliated with or endorsed by Raspberry Pi Ltd. Raspberry Pi is a trademark of Raspberry Pi Ltd. Use at your own risk.
 
 ## Background
 I recently purchased a known faulty Raspberry PI 5 from eBay as a DIY challenge to see if I could fix it. I 100% knew the risk I was taking. The seller described the situation as:
